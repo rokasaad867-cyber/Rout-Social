@@ -1,0 +1,97 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #261b37;
+  background: #f7f5fc;
+  font-synthesis: none;
+}
+h1,
+h2,
+h3,
+.font-display {
+  font-family: Outfit, sans-serif;
+}
+button,
+a,
+input,
+textarea {
+  transition: all 0.2s ease;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #b9a5e8;
+  outline-offset: 2px;
+}
+.card {
+  background: white;
+  border: 1px solid #eee9f5;
+  border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(55, 29, 91, 0.035);
+}
+.field {
+  width: 100%;
+  border: 1px solid #e7e1f0;
+  border-radius: 14px;
+  background: #fbfaff;
+  padding: 12px 15px;
+  outline: none;
+}
+.field:focus {
+  border-color: #9b76d2;
+  box-shadow: 0 0 0 3px #eadff9;
+}
+.btn-primary {
+  background: #6935ad;
+  color: white;
+  border-radius: 14px;
+  padding: 11px 18px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px #6935ad25;
+}
+.btn-primary:hover {
+  background: #542691;
+  transform: translateY(-1px);
+}
+.btn-soft {
+  background: #f1eafb;
+  color: #6135a0;
+  border-radius: 13px;
+  padding: 10px 15px;
+  font-weight: 700;
+}
+.btn-soft:hover {
+  background: #e9dcf9;
+}
+.skeleton {
+  background: linear-gradient(100deg, #eee9f6 20%, #f9f7fd 40%, #eee9f6 60%);
+  background-size: 200% 100%;
+  animation: shine 1.5s infinite;
+}
+@keyframes shine {
+  to {
+    background-position-x: -200%;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-rise {
+  animation: rise 0.35s ease both;
+}
